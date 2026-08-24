@@ -7,7 +7,7 @@
 * Experience with **ARM Cortex-M, STM32, FreeRTOS, AUTOSAR, Embedded C, and real-time systems**
 * Former **Project Manager & Electrical Team Lead** at T-Racers Formula Student Team
 
-## Latest Projects
+## Selected Projects
 
 ### Bipedal Humanoid Robot - Embedded Control System
 
@@ -39,7 +39,7 @@ Bare-metal Embedded C implementation of **SysTick and NVIC drivers** for the TM4
 
 [View Repository](https://github.com/Eid2512/ARM-Cortex-M4-SysTick-NVIC-Drivers)
 
-### ATmega328P Data Logger PCB
+### Data Logger PCB
 
 Two-layer embedded hardware design in **KiCad**, integrating an ATmega328P, external EEPROM, RTC, and I2C/SPI/UART expansion interfaces.
 
