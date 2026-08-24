@@ -47,10 +47,10 @@ Two-layer embedded hardware design in **KiCad**, integrating an ATmega328P, exte
 
 ## Technical Focus
 
-**Embedded Software:** Embedded C/C++, FreeRTOS, AUTOSAR Classic
-**MCUs:** ARM Cortex-M, STM32, Tiva-C
-**Interfaces:** CAN, UART, SPI, I2C
-**Development:** Git/GitHub, STM32CubeIDE, Code Composer Studio, JTAG/SWD debugging
+- **Embedded Software:** Embedded C/C++, FreeRTOS, AUTOSAR Classic
+- **MCUs:** ARM Cortex-M, STM32, Tiva-C
+- **Interfaces:** CAN, UART, SPI, I2C
+- **Development:** Git/GitHub, STM32CubeIDE, Code Composer Studio, JTAG/SWD debugging
 
 ## Connect
 
