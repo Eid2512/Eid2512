@@ -43,7 +43,7 @@ Bare-metal Embedded C implementation of **SysTick and NVIC drivers** for the TM4
 
 Two-layer embedded hardware design in **KiCad**, integrating an ATmega328P, external EEPROM, RTC, and I2C/SPI/UART expansion interfaces.
 
-[View Repository](https://github.com/Eid2512/ATmega328P-Data-Logger-PCB)
+[View Repository](https://github.com/Eid2512/Data-Logger-PCB)
 
 ## Technical Focus
 
