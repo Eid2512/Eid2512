@@ -2,7 +2,7 @@
 
 **Embedded Software Engineer** with a background in mechatronics engineering and hands-on experience in **automotive and robotics embedded systems**.
 
-* Mechatronics Engineering graduate from Tanta University — **Ranked 1st in Class**
+* Mechatronics Engineering graduate from Tanta University - **Ranked 1st in Class**
 * Former **Embedded Software Engineering Intern at Siemens EDA**
 * Experience with **ARM Cortex-M, STM32, FreeRTOS, AUTOSAR, Embedded C, and real-time systems**
 * Former **Project Manager & Electrical Team Lead** at T-Racers Formula Student Team
