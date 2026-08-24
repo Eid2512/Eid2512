@@ -7,9 +7,9 @@
 * Experience with **ARM Cortex-M, STM32, FreeRTOS, AUTOSAR, Embedded C, and real-time systems**
 * Former **Project Manager & Electrical Team Lead** at T-Racers Formula Student Team
 
-## Selected Projects
+## Latest Projects
 
-### Bipedal Humanoid Robot — Embedded Control System
+### Bipedal Humanoid Robot - Embedded Control System
 
 Distributed real-time embedded system based on **STM32 Nucleo-F446RE and FreeRTOS**, including actuator control, sensor acquisition, inter-controller UART communication, and embedded debugging.
 
